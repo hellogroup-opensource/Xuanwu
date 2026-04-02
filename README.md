@@ -1,4 +1,4 @@
-# Xuanwu VL-2B
+# Xuanwu
 
 ### Evolving General Multimodal Models into an Industrial-Grade Foundation for Content Ecosystems
 
